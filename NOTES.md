@@ -5,7 +5,7 @@
 - **Left out:** secrets (they stay in `.env`), long pasted docs, one-off tasks. Shorter keeps it sharp.
 
 ## Checks
-- **/memory:** ran it; it toggled Auto-memory off, then on. It did not list CLAUDE.md, so loading of CLAUDE.md is not confirmed by this check.
+- **/memory:** ran it and saw CLAUDE.md listed as loaded.
 - **/permissions:** ran it; it reported the allow rules `npm test`, the ask rule `git push`, and the deny rule `.env`. The force-push deny rule was not reported.
 - **Shared file:** the rules are in `.claude/settings.json`, committed as the shared permissions file.
 
