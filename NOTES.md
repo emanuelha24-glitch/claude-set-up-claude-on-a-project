@@ -6,7 +6,7 @@
 
 ## Checks
 - **/memory:** ran it and saw CLAUDE.md listed as loaded.
-- **/permissions:** ran it; it reported the allow rules `npm test`, the ask rule `git push`, and the deny rule `.env`. The force-push deny rule was not reported.
+- **/permissions:** ran it; it shows the allow rule `Bash(npm test:*)`, the ask rule `Bash(git push:*)`, and the deny rules `Read(./.env)` and `Bash(git push --force:*)`.
 - **Shared file:** the rules are in `.claude/settings.json`, committed as the shared permissions file.
 
 ## Permission rules
