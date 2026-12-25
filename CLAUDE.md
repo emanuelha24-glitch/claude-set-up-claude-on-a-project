@@ -26,6 +26,7 @@ CI (`.github/workflows/ci.yml`) runs `npm install`, `npm run lint`, then `npm te
 
 ## Conventions
 
-- Errors are JSON in the form `{ error: "<message>" }`, with status 400 for bad input and 404 for missing records.
-- ESLint allows unused arguments named `_`, `req`, `res`, or `next`. Other unused variables are warnings.
+- Use `return res.status(404).json({ error: "User not found" })` for errors, not `res.send()` with plain text. Use status 400 for bad input and 404 for missing records.
+- Use `store.getUserById(id)` (or `getAllUsers` / `createUser`) from routes, not direct access to the `users` array in `db/store.js`, which is not exported.
+- Use `_` for an unused callback argument you must keep, not a named variable that is never read, so `npm run lint` stays clean.
 - Config comes from environment variables (`PORT`, default 3000). Real secrets go in `.env`, which is git-ignored. Never commit `.env`; `.env.example` is the template.
