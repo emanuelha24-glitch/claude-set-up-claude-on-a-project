@@ -4,7 +4,7 @@ This file provides guidance to Claude Code (claude.ai/code) when working with co
 
 ## Project
 
-Starter Express API (Node.js, CommonJS) for the Claude Code course. It uses an in-memory data store, so data resets when the server restarts. Units after this one build on the same repo.
+Express API (Node.js, CommonJS) with an in-memory data store that resets on restart.
 
 ## Commands
 
